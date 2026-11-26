@@ -20,7 +20,7 @@ services:
         generateValue: true
       - key: JWT_ALGORITHM
         value: HS256
-      - key: JWT_EXPIRES_MINUTES
+      - key: JWT_EXPIRATION_MINUTES
         value: "120"
       - key: CORS_ORIGINS
         sync: false
